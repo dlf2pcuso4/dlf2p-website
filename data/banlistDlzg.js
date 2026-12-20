@@ -53,8 +53,10 @@ let banlistDlzg = [
   { name: "Smoke Grenade of the Thief", banStatus: "Forbidden" },
   { name: "Chain Close", banStatus: "Forbidden" },
   { name: "Infernity Barrier", banStatus: "Forbidden" },  
-  { name: "Crimson Nova the Dark Cubic Lord", banStatus: "Limited 3" },
   { name: "Geira Guile the Cubic King", banStatus: "Limited 3" },
+  { name: "Diamond Dust", banStatus: "Limited 1" },
+  { name: "Stealth Kragen Spawn", banStatus: "Limited 1" },  
+  { name: "Cubic Karma", banStatus: "Limited 3" },
 ];
 let banlistDlzgSkill = [
   "Captivating Bird Call",
